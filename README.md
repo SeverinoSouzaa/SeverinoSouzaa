@@ -14,7 +14,7 @@ I'm <b>Severino Souza</b>, an Information Systems undergraduate at the <a href="
 | :--- | :--- |
 | **Deep Learning & Computer Vision** | Neural network modeling, visual data processing, and applied deep learning pipelines for detection and classification tasks. |
 | **Data Science & Operations Research** | Data preprocessing, exploratory and statistical analysis, predictive modeling (including academic dropout prediction), and optimization methods for decision support. |
-| **Software Architecture & Backend** | Modular system design, architectural patterns, RESTful APIs, and cross-platform service integration using Node.js, NestJS, React Native, and Expo. |
+| **Software Architecture & Backend** | Modular system design, architectural patterns, RESTful APIs, and cross-platform service integration using Node.js, NestJS, and React Native. |
 
 <br />
 
@@ -40,7 +40,6 @@ I'm <b>Severino Souza</b>, an Information Systems undergraduate at the <a href="
     <img alt="Node.js" src="https://img.shields.io/badge/Node.js-8565FF?style=for-the-badge&logo=nodedotjs&logoColor=white" height="32" />
     <img alt="NestJS" src="https://img.shields.io/badge/NestJS-8565FF?style=for-the-badge&logo=nestjs&logoColor=white" height="32" />
     <img alt="React Native" src="https://img.shields.io/badge/React%20Native-8565FF?style=for-the-badge&logo=react&logoColor=white" height="32" />
-    <img alt="Expo" src="https://img.shields.io/badge/Expo-8565FF?style=for-the-badge&logo=expo&logoColor=white" height="32" />
     <img alt="HTML5" src="https://img.shields.io/badge/HTML5-8565FF?style=for-the-badge&logo=html5&logoColor=white" height="32" />
     <img alt="CSS3" src="https://img.shields.io/badge/CSS3-8565FF?style=for-the-badge&logo=css&logoColor=white" height="32" />
   </p>
