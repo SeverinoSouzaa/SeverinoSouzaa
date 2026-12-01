@@ -25,11 +25,10 @@ I'm <b>Severino Souza</b>, an Information Systems undergraduate at the <a href="
   <p>
     <img alt="Python" src="https://img.shields.io/badge/Python-8565FF?style=for-the-badge&logo=python&logoColor=white" height="32" />
     <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-8565FF?style=for-the-badge&logo=pytorch&logoColor=white" height="32" />
-    <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-8565FF?style=for-the-badge&logo=scikitlearn&logoColor=white" height="32" />
+    <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-8565FF?style=for-the-badge&logo=tensorflow&logoColor=white" height="32" />
     <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-8565FF?style=for-the-badge&logo=opencv&logoColor=white" height="32" />
     <img alt="Pandas" src="https://img.shields.io/badge/Pandas-8565FF?style=for-the-badge&logo=pandas&logoColor=white" height="32" />
     <img alt="NumPy" src="https://img.shields.io/badge/NumPy-8565FF?style=for-the-badge&logo=numpy&logoColor=white" height="32" />
-    <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8565FF?style=for-the-badge&logo=scipy&logoColor=white" height="32" />
     <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-8565FF?style=for-the-badge&logo=jupyter&logoColor=white" height="32" />
   </p>
 
@@ -39,6 +38,7 @@ I'm <b>Severino Souza</b>, an Information Systems undergraduate at the <a href="
     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-8565FF?style=for-the-badge&logo=javascript&logoColor=white" height="32" />
     <img alt="Node.js" src="https://img.shields.io/badge/Node.js-8565FF?style=for-the-badge&logo=nodedotjs&logoColor=white" height="32" />
     <img alt="NestJS" src="https://img.shields.io/badge/NestJS-8565FF?style=for-the-badge&logo=nestjs&logoColor=white" height="32" />
+    <img alt="Prisma" src="https://img.shields.io/badge/Prisma-8565FF?style=for-the-badge&logo=prisma&logoColor=white" height="32" />
     <img alt="React Native" src="https://img.shields.io/badge/React%20Native-8565FF?style=for-the-badge&logo=react&logoColor=white" height="32" />
     <img alt="HTML5" src="https://img.shields.io/badge/HTML5-8565FF?style=for-the-badge&logo=html5&logoColor=white" height="32" />
     <img alt="CSS3" src="https://img.shields.io/badge/CSS3-8565FF?style=for-the-badge&logo=css&logoColor=white" height="32" />
